@@ -1,17 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <rect width="32" height="32" rx="4" fill="#000" />
-  <text
-    x="16"
-    y="22"
-    text-anchor="middle"
-    font-family="'Helvetica Neue', Helvetica, sans-serif"
-    font-weight="900"
-    font-style="italic"
-    font-size="13.5"
-    fill="#fff"
-    stroke="#fff"
-    stroke-width="0.8"
-    paint-order="stroke"
-    letter-spacing="1.2"
-  >ZYF</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient
+      id="zyf-icon-bg"
+      gradientUnits="userSpaceOnUse"
+      x1="0"
+      y1="0"
+      x2="64"
+      y2="64"
+    >
+      <stop offset="0%" stop-color="#252726" />
+      <stop offset="100%" stop-color="#111211" />
+    </linearGradient>
+    <clipPath id="zyf-icon-clip">
+      <rect width="64" height="64" rx="15" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#zyf-icon-clip)">
+    <rect width="64" height="64" fill="url(#zyf-icon-bg)" />
+    <path
+      fill="#f7f7f2"
+      d="M16.2 16.5 H44.8 L43.4 23.8 L22.4 40.2 H41.2 L39.8 47.5 H11.2 L12.6 40.2 L33.6 23.8 H14.8 Z"
+    />
+    <circle cx="48.5" cy="43.1" r="4.5" fill="#8fb398" />
+  </g>
 </svg>
