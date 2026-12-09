@@ -1,6 +1,6 @@
 # ZYF.IM
 
-> Yifans_Z 的个人网站。生活记录、阅读随笔和个人项目。
+> Yifans_Z 的个人网站。生活记录、阅读随笔与日常片段。
 
 文章中的经历和观点以各自的发布或更新时间为背景。
 
@@ -8,10 +8,10 @@
 
 - [首页](https://zyf.im/): Yifans_Z 的个人介绍与近期写作。
 - [文章](https://zyf.im/archives/): 按年份浏览已发表文章。
-- [项目](https://zyf.im/projects/): 个人项目及其介绍。
+- [Moments](https://zyf.im/moments/): 随手记下的片段、想法与摘录。
 - [关于](https://zyf.im/about/): 作者的关于页面。
 - [时间线](https://zyf.im/timeline/): 生活与工作中的重要节点。
-- [Homelab](https://zyf.im/homelab/): 家里网络与设备的当前配置。
+- [项目](https://zyf.im/projects/): 个人项目及其介绍。
 - [友链](https://zyf.im/friends/): 作者收藏的朋友网站。
 
 ## 已发表文章
